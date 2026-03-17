@@ -1,11 +1,11 @@
 
-nombre_usuario = input("Introduce tu nombre: ")
+nombre_usuario = input("Introduce nombre: ")
 print("Hola " + nombre_usuario)
 
 
-num1 = input("Ingresa el primer número: ")
-num2 = input("Ingresa el segundo número: ")
+numero1 = input("Ingresa el primer núm: ")
+numero2 = input("Ingresa el segundo núm: ")
 
 
-resultado = float(num1) + float(num2)
-print("La suma correcta es:", resultado)
+resul = float(numero1) + float(numero2)
+print("La suma correcta es:", resul)
